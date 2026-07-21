@@ -21,7 +21,7 @@ dependencies = [
     "opentelemetry-instrumentation-langchain>=0.48.1",
     "langsmith[otel]",
     "bedrock-agentcore-starter-toolkit",
-    "mcp>=1.0.0",
+    "mcp>=1.28.1",
     "langchain-mcp>=0.1.0",
     "langchain-mcp-adapters>=0.1.0"
 ]
