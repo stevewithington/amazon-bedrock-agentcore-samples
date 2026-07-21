@@ -14,14 +14,14 @@ dependencies = [
     "langchain-openai>=0.1.0",
     "langgraph>=0.1.0",
     "pydantic>=2.5.0",
-    "pydantic-settings>=2.1.0",
+    "pydantic-settings>=2.14.2",
     "structlog>=23.2.0",
     "tavily-python>=0.3.0",
     "uvicorn[standard]>=0.24.0",
     "opentelemetry-instrumentation-langchain>=0.48.1",
     "langsmith[otel]",
     "bedrock-agentcore-starter-toolkit",
-    "mcp>=1.0.0",
+    "mcp>=1.28.1",
     "langchain-mcp>=0.1.0",
     "langchain-mcp-adapters>=0.1.0"
 ]
