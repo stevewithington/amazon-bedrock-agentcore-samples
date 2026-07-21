@@ -36,7 +36,7 @@ strands-agents>=1.0.0
 strands-agents-tools>=0.2.0
 
 # Web interface
-streamlit>=1.47.0
+streamlit>=1.54.0
 streamlit-cookies-controller>=0.0.4
 
 # Additional development dependencies
