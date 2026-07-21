@@ -137,7 +137,7 @@ markupsafe==3.0.2
     # via jinja2
 matplotlib==3.10.6
     # via finance-assistant (pyproject.toml)
-mcp==1.23.0
+mcp==1.28.1
     # via strands-agents
 mdurl==0.1.2
     # via markdown-it-py
@@ -189,7 +189,7 @@ pathable==0.4.4
     # via jsonschema-path
 peewee==3.18.2
     # via yfinance
-pillow==11.3.0
+pillow==12.3.0
     # via
     #   matplotlib
     #   strands-agents-tools
@@ -301,7 +301,7 @@ slack-sdk==3.36.0
     # via slack-bolt
 sniffio==1.3.1
     # via anyio
-soupsieve==2.8
+soupsieve==2.8.4
     # via beautifulsoup4
 sse-starlette==3.0.2
     # via mcp
