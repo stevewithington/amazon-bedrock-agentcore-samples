@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=83.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -34,7 +34,7 @@ dependencies = [
     "python-multipart>=0.0.6",
     "boto3==1.39.7",
     "botocore==1.39.7",
-    "awscli==1.41.7",
+    "awscli==1.44.78",
     "bedrock-agentcore>=0.1.1",
     "opentelemetry-instrumentation-langchain",
     "aws-opentelemetry-distro~=0.10.1",
